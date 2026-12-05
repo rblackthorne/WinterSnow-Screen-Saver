@@ -1,12 +1,12 @@
-#WinterSnow for macOS
+# WinterSnow for macOS
 
 WinterSnow is a customizable falling snow screen saver for macOS, featuring 24 procedurally generated snowflake designs, realistic layered snowfall, subtle drifting motion, and sparkling ice-crystal effects, drawn over a customizable gradient color background. Snowflakes vary in size, depth, speed, rotation, and movement, producing a natural sense of depth as they fall across the screen.
 
-##Installation
+## Installation
 
 Download WinterSnow.zip, unzip, double-click on WinterSnow.screensaver and choose to install.
 
-##Features
+## Features
 
 * 24 Snowflake Designs: A varied collection of procedurally generated crystal patterns, including classic dendrites, stellar plates, feathered plumes, lace starbursts, geometric crystals, broad-sector plates, filigree rosettes, and more.
 * Adjustable Snowflake Size: Customize crystal sizes from 16 to 84 points.
@@ -22,13 +22,13 @@ Download WinterSnow.zip, unzip, double-click on WinterSnow.screensaver and choos
 * Persistent Preferences: Your customization settings are retained between sessions.
 * Reset Defaults: Easily restore the original settings.
 
-##Graphics & Animation
+## Graphics & Animation
 
 WinterSnow generates its snowflake artwork programmatically using Core Graphics and renders the animated snowfall with Core Animation layers. Snowflake textures and sparkle effects are generated at high resolution, eliminating the need for external image assets.
 
 The screen saver uses a 60 FPS animation target and adjusts movement using elapsed frame time for smooth animation.
 
-##Technology
+## Technology
 
 * Swift
 * macOS ScreenSaver framework
@@ -38,7 +38,7 @@ The screen saver uses a 60 FPS animation target and adjusts movement using elaps
 * Procedural graphics generation
 * No external dependencies or network access required
 
-##Customization
+## Customization
 
 Open the screen saver settings to adjust snowflake size, fall speed, snowflake count, and sparkle intensity. Choose from five winter-themed background palettes or select a custom color.
 
